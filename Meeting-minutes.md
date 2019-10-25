@@ -1,1 +1,2 @@
 * **Sep. 14, 2019**: [Plenary Meeting 1](https://github.com/UIUC-ISS-Student-Launch-19-20/Meetings/wiki/%5B10.14.19%5D-Plenary-Meeting-1)
+* **Oct. 23, 2019**: [Plenary Meeting 7](https://github.com/UIUC-ISS-Student-Launch-19-20/Meetings/wiki/%5B10.23.19%5D-Plenary-Meeting-7)
