@@ -4,4 +4,4 @@
 * **Nov. 6, 2019**: [Plenary Meeting 10](https://github.com/UIUC-ISS-Student-Launch-19-20/Meetings/wiki/%5B11.6.2019%5D-Plenary-Meeting-10)
 * **Nov. 13, 2019**: [Plenary Meeting 11](https://github.com/UIUC-ISS-Student-Launch-19-20/Meetings/wiki/%5B11.13.2019%5D-Plenary-Meeting-11)
 * **Nov. 20, 2019**: [Plenary Meeting 12](https://github.com/UIUC-ISS-Student-Launch-19-20/Meetings/wiki/%5B11.20.2019%5D-Plenary-Meeting-12)
-* **Nov. 20, 2019**: [Plenary Meeting 12](https://github.com/UIUC-ISS-Student-Launch-19-20/Meetings/wiki/%5B12.11.19%5D-Plenary-Meeting-13)
+* **Dec. 11, 2019**: [Plenary Meeting 12](https://github.com/UIUC-ISS-Student-Launch-19-20/Meetings/wiki/%5B12.11.19%5D-Plenary-Meeting-13)
